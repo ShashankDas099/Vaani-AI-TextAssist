@@ -1,84 +1,114 @@
-# 🧠 VAANI AI – TextAssist
+<h1 align="center">🧠 VAANI AI – TextAssist</h1>
+
+<p align="center">
+  <strong>An AI-powered document assistant that extracts text from PDFs, answers questions using Google Gemini AI, and converts text into speech for enhanced accessibility.</strong>
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-3.1-black?style=for-the-badge&logo=flask" />
+  <img src="https://img.shields.io/badge/Flask-3.1-000000?style=for-the-badge&logo=flask" />
   <img src="https://img.shields.io/badge/Google-Gemini_AI-4285F4?style=for-the-badge&logo=google" />
   <img src="https://img.shields.io/badge/OCR-Tesseract-5C2D91?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Text_to_Speech-gTTS-FF6F00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Text--to--Speech-gTTS-FF6F00?style=for-the-badge" />
 </p>
 
-<p align="center">
-An AI-powered document assistant that extracts text from PDF files, simplifies complex content using Google Gemini, answers questions based on uploaded documents, and converts text into speech for improved accessibility.
-</p>
-
-<p align="center">
+---
 
 ## 🌐 Live Demo
 
-🚀 **Try the application here:**  
+🚀 **Try the application here:**
+
 **https://vaani-ai-textassist-1.onrender.com/**
 
-</p>
-
 ---
 
-# 📖 About the Project
+# 📖 Overview
 
-**VAANI AI – TextAssist** is an AI-powered accessibility and learning assistant designed to help users understand text extracted from PDF documents. It combines **Optical Character Recognition (OCR)** with **Google Gemini AI** to provide intelligent question answering and uses **Text-to-Speech (TTS)** to make information more accessible.
+**VAANI AI – TextAssist** is an intelligent document assistant that enables users to interact with PDF documents using Artificial Intelligence.
 
-The application is designed for users who need a simple and interactive way to extract knowledge from documents instead of reading lengthy PDFs manually.
+The application extracts text from uploaded PDF files using **OCR (Tesseract OCR)**, processes the extracted content, and leverages **Google Gemini AI** to answer questions, simplify information, and improve accessibility through **Text-to-Speech (gTTS)**.
 
----
-
-# 🎯 Who is this Project Designed For?
-
-VAANI AI – TextAssist is especially useful for:
-
-- 🎓 Students preparing for exams from PDF notes
-- 👨‍🏫 Teachers creating learning material
-- 📚 Researchers reading long documents
-- 👨‍💻 Developers exploring AI-powered document assistants
-- ♿ People with visual impairments who benefit from text-to-speech
-- 📖 Anyone who wants to ask questions directly from PDF content instead of reading the entire document
+The project is designed to reduce the effort of manually reading lengthy documents by allowing users to ask questions directly from the document.
 
 ---
 
 # ✨ Features
 
 - 📄 Upload PDF documents
-- 🔍 Extract text using OCR (Tesseract OCR)
-- 🤖 AI-powered question answering using Google Gemini
-- 🔊 Convert extracted text into speech
-- 🧠 Intelligent document understanding
-- 💬 Interactive question-answer interface
-- ⚡ Fast and lightweight Flask application
-- 🌐 Simple web interface
+- 🔍 OCR-based text extraction
+- 🤖 AI-powered Question Answering
+- 📝 Intelligent document understanding
+- 🔊 Text-to-Speech conversion
+- ⚡ Fast Flask backend
+- 🌐 Clean and responsive web interface
+- 📚 Simplified document learning
 
 ---
 
-# 🛠️ Tech Stack
+# 🎯 Target Users
 
-### Backend
+- 🎓 Students
+- 👨‍🏫 Teachers
+- 📚 Researchers
+- 👨‍💻 Developers
+- ♿ Accessibility users
+- 📖 Anyone working with PDF documents
+
+---
+
+# 🛠 Tech Stack
+
+## Backend
+
 - Python
 - Flask
 
-### AI
+## Artificial Intelligence
+
 - Google Gemini API
 - Google Generative AI SDK
 
-### OCR
+## OCR
+
 - Tesseract OCR
 - PyMuPDF (fitz)
-- Pillow (PIL)
+- Pillow
 
-### Text-to-Speech
+## Text-to-Speech
+
 - Google Text-to-Speech (gTTS)
 
-### Frontend
+## Frontend
+
 - HTML5
 - CSS3
 - JavaScript
+
+---
+
+# 🏗 Project Architecture
+
+```text
+              PDF Upload
+                   │
+                   ▼
+          OCR (Tesseract OCR)
+                   │
+                   ▼
+        Extracted Text Processing
+                   │
+                   ▼
+          Google Gemini AI
+         ┌─────────┴─────────┐
+         ▼                   ▼
+ Question Answering   Text Simplification
+         │
+         ▼
+   Text-to-Speech (gTTS)
+         │
+         ▼
+         User
+```
 
 ---
 
@@ -98,20 +128,20 @@ VAANI-AI-TEXTASSIST/
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-└── .env (Not included)
+└── .env
 ```
 
 ---
 
-# ⚙️ Installation
+# ⚙ Installation
 
-### Clone the repository
+Clone the repository
 
 ```bash
-git clone https://github.com/Sumit692/Vaani-AI-TextAssist.git
+git clone https://github.com/ShashankDas099/Vaani-AI-TextAssist.git
 ```
 
-Go into the project folder
+Move into the project directory
 
 ```bash
 cd Vaani-AI-TextAssist
@@ -125,13 +155,13 @@ python -m venv venv
 
 Activate the environment
 
-Windows
+### Windows
 
 ```bash
 venv\Scripts\activate
 ```
 
-Linux / macOS
+### Linux/macOS
 
 ```bash
 source venv/bin/activate
@@ -155,7 +185,7 @@ GEMINI_API_KEY=YOUR_GEMINI_API_KEY
 
 ---
 
-# ▶️ Run the Application
+# ▶ Running the Application
 
 ```bash
 python app.py
@@ -169,42 +199,61 @@ http://127.0.0.1:5000
 
 ---
 
-# 🚀 How It Works
+# 🚀 Workflow
 
 1. Upload a PDF document.
-2. OCR extracts text from the document.
-3. Extracted content is processed.
+2. Extract text using OCR.
+3. Process extracted content.
 4. Ask questions about the document.
 5. Google Gemini generates intelligent responses.
-6. The application can also convert text into speech for improved accessibility.
+6. Convert text into speech if required.
 
 ---
 
 # 📸 Screenshots
 
-<img width="1366" height="768" alt="Screenshot (6)" src="https://github.com/user-attachments/assets/7ca01f02-31b5-467b-b0f4-72152a6e2eb4" />
-<img width="1366" height="768" alt="Screenshot (7)" src="https://github.com/user-attachments/assets/3ddc4c23-4273-4c96-908d-f5b161cf53bb" />
-<img width="1366" height="768" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/29d31ab9-f3c0-4df0-a69a-c6314892a93a" />
+> Replace the images below with your own screenshots.
 
+<p align="center">
+<img width="900" src="YOUR_SCREENSHOT_1">
+</p>
+
+<p align="center">
+<img width="900" src="YOUR_SCREENSHOT_2">
+</p>
+
+<p align="center">
+<img width="900" src="YOUR_SCREENSHOT_3">
+</p>
 
 ---
 
-# 🔮 Future Improvements
+# 🚀 Future Enhancements
 
-- 📁 Support multiple file formats
-- 🌍 Multilingual translation
-- 📝 Automatic summarization
-- 🎤 Voice-based questioning
-- 📚 Document history
-- 👥 User authentication
-- ☁️ Cloud deployment
-- 📱 Responsive mobile interface
+- 📄 Multiple document support
+- 🌍 Multi-language translation
+- 📝 AI document summarization
+- 🎤 Voice-based interaction
+- 📚 Chat history
+- 👤 User authentication
+- ☁ Cloud deployment improvements
+- 📱 Mobile responsive interface
+
+---
+
+# 👥 Team
+
+| Name | Contribution |
+|------|--------------|
+| **Raj Mishra** | Backend Development & AI Integration |
+| **Sumit Kumar Singh** | Backend Development & Deployment |
+| **Shashank Das** | Frontend Development, UI/UX & Documentation |
 
 ---
 
 # 🤝 Contributing
 
-Contributions are welcome.
+Contributions are welcome!
 
 1. Fork the repository
 2. Create a feature branch
@@ -216,7 +265,7 @@ git checkout -b feature-name
 3. Commit your changes
 
 ```bash
-git commit -m "Added new feature"
+git commit -m "Add new feature"
 ```
 
 4. Push to GitHub
@@ -231,17 +280,23 @@ git push origin feature-name
 
 # 📄 License
 
-This project is intended for educational and learning purposes.
+This project is developed for educational and learning purposes.
 
 ---
 
-# 👨‍💻 Author
+# 🙏 Acknowledgements
 
-**Sumit Kumar Singh**
+This project utilizes several open-source technologies:
 
-- GitHub: https://github.com/Sumit692
-- LinkedIn: https://www.linkedin.com/in/sumitkumarsingh24/
+- Flask
+- Google Gemini API
+- Tesseract OCR
+- PyMuPDF
+- Pillow
+- Google Text-to-Speech (gTTS)
+
+Special thanks to the open-source community for making these technologies available.
 
 ---
 
-⭐ If you found this project useful, consider giving it a **Star** on GitHub!
+<h3 align="center">⭐ If you found this project useful, consider giving it a Star!</h3>
