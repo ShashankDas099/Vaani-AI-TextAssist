@@ -241,13 +241,30 @@ http://127.0.0.1:5000
 
 ---
 
-# 👥 Team
+# 👥 Development Team
 
-| Name | Contribution |
-|------|--------------|
-| **Raj Mishra** | Backend Development & AI Integration |
-| **Sumit Kumar Singh** | Backend Development & Deployment |
-| **Shashank Das** | Frontend Development, UI/UX & Documentation |
+<table>
+<tr>
+<th>Name</th>
+<th>Role</th>
+</tr>
+
+<tr>
+<td><strong>Raj Mishra</strong></td>
+<td>Frontend Development (HTML, CSS, JavaScript & UI/UX)</td>
+</tr>
+
+<tr>
+<td><strong>Sumit Kumar Singh</strong></td>
+<td>Backend Development, Flask Integration & Deployment</td>
+</tr>
+
+<tr>
+<td><strong>Shashank Das</strong></td>
+<td>Backend Development, AI Integration (Google Gemini), OCR & Application Logic</td>
+</tr>
+
+</table>
 
 ---
 
