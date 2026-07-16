@@ -210,23 +210,7 @@ http://127.0.0.1:5000
 
 ---
 
-# 📸 Screenshots
 
-> Replace the images below with your own screenshots.
-
-<p align="center">
-<img width="900" src="YOUR_SCREENSHOT_1">
-</p>
-
-<p align="center">
-<img width="900" src="YOUR_SCREENSHOT_2">
-</p>
-
-<p align="center">
-<img width="900" src="YOUR_SCREENSHOT_3">
-</p>
-
----
 
 # 🚀 Future Enhancements
 
